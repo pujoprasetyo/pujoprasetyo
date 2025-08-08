@@ -1,7 +1,7 @@
 
 # 👋 Hi there, I'm Pujo Prasetyo Aji
 
-🎓 A Computer Science graduate with a deep passion for data and technology. I transitioned from IT Project Management to the exciting world of Data Analytics and Data Science after completing an intensive Full-Stack Data Science Bootcamp at Hacktiv8.
+🎓 A Computer Science graduate with a deep passion for data and technology. I'm focused to the exciting world of Data Analytics and Data Science after completing an intensive Full-Stack Data Science Bootcamp at Hacktiv8.
 
 🚀 My mission is to help businesses make data-driven decisions by transforming raw data into meaningful insights. Whether it’s through dashboards, machine learning models, or NLP applications — I thrive on solving problems with data.
 
